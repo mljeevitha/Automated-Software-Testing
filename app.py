@@ -1,6 +1,6 @@
 
 def add(a, b):
-    return a + 9
+    return a + b
 
 def subtract(a, b):
     return a - b
